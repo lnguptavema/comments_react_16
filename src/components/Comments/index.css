@@ -1,0 +1,86 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  align-self: center;
+  width: 100vw;
+}
+
+.Container {
+  display: flex;
+  flex-direction: row;
+}
+.cardItem {
+  display: flex;
+
+  flex-direction: column;
+  box-shadow: 0vw;
+}
+button {
+  cursor: pointer;
+  background-color: #0284c7;
+  color: white;
+  width: 16vw;
+  height: 3vh;
+  border: 0px;
+  margin: 5px;
+  border-radius: 3px;
+}
+textarea {
+  margin: 5px;
+  border: 1px solid;
+}
+span {
+  color: black;
+}
+.containerCount {
+  display: flex;
+}
+.countParagraph {
+  background-color: #0284c7;
+  width: 5vw;
+  color: white;
+  align-self: center;
+  align-content: center;
+  border-radius: 5px;
+  text-align: center;
+}
+.commentsCount {
+  margin: 10px;
+  align-self: center;
+}
+img {
+  width: 35vw;
+  height: 25vh;
+  margin-left: 30px;
+  align-self: center;
+  margin-top: 40px;
+  align-items: center;
+  display: flex;
+  align-content: center;
+}
+@media (max-width: 767px) {
+  .addComment {
+    width: 29vw;
+    height: 4vh;
+    font-size: 10px;
+  }
+  textarea {
+    height: 15vh;
+  }
+  .Container {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .countParagraph {
+    width: 10vw;
+    height: 4vh;
+  }
+  ul {
+    padding: 0px;
+  }
+  img {
+    margin: 0px;
+    width: 70vw;
+  }
+}
